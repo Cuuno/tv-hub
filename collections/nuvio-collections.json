@@ -3783,11 +3783,11 @@
     "folders": [
       {
         "id": "04044376-5241-43c6-98b6-40799710f8c3",
-        "title": "Marvel Cinematic Universe",
+        "title": "Universo Marvel",
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/franquicias/marvel_cinematic_universe.webp",
         "coverEmoji": null,
-        "focusGifUrl": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/marvel_cinematic_universe.webp",
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/franquicias/marvel_cinematic_universe.webp",
         "heroVideoUrl": null,
@@ -3835,15 +3835,17 @@
             "catalogId": "collection_mcu",
             "genre": "None"
           }
-        ]
+        ],
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "700c6c7a-fe6b-48c2-bb5c-a6fd77aa5168",
-        "title": "DC Universe",
+        "title": "Universo DC",
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/franquicias/dc_universe.webp",
         "coverEmoji": null,
-        "focusGifUrl": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/dc_universe.webp",
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/franquicias/dc_universe.webp",
         "heroVideoUrl": null,
@@ -3865,7 +3867,9 @@
             "catalogId": "collection_dc_universe_mdb",
             "genre": "None"
           }
-        ]
+        ],
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "c283c06d-4bdc-4ae7-86c1-5a2056b4ae51",
@@ -3873,7 +3877,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/franquicias/harry_potter.webp",
         "coverEmoji": null,
-        "focusGifUrl": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/harry_potter.webp",
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/franquicias/harry_potter.webp",
         "heroVideoUrl": null,
@@ -3955,15 +3959,17 @@
               }
             }
           }
-        ]
+        ],
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "f9223278-590d-46f8-8afd-15c885c245c0",
-        "title": "The Conjuring",
+        "title": "El Conjuro",
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/franquicias/the_conjuring.webp",
         "coverEmoji": null,
-        "focusGifUrl": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/the_conjuring.webp",
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/franquicias/the_conjuring.webp",
         "heroVideoUrl": null,
@@ -4025,7 +4031,9 @@
               }
             }
           }
-        ]
+        ],
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "85a3382d-6cfc-478b-9ca2-045519f21ba0",
@@ -4033,7 +4041,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/franquicias/alien.webp",
         "coverEmoji": null,
-        "focusGifUrl": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/alien.webp",
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/franquicias/alien.webp",
         "heroVideoUrl": null,
@@ -4055,7 +4063,9 @@
             "catalogId": "collection_alien",
             "genre": "None"
           }
-        ]
+        ],
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "133d245b-c6ac-4e69-a5eb-59e2aa5abe02",
@@ -4063,7 +4073,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/franquicias/avatar.webp",
         "coverEmoji": null,
-        "focusGifUrl": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/avatar.webp",
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/franquicias/avatar.webp",
         "heroVideoUrl": null,
@@ -4085,7 +4095,9 @@
             "catalogId": "collection_avatar",
             "genre": "None"
           }
-        ]
+        ],
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "ee49de11-0755-45b2-a167-9428339f2b7a",
@@ -4093,7 +4105,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/franquicias/batman.webp",
         "coverEmoji": null,
-        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/batman.gif",
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/batman.webp",
         "focusGifEnabled": true,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/franquicias/batman.webp",
         "heroVideoUrl": null,
@@ -4116,16 +4128,16 @@
             "genre": "None"
           }
         ],
-        "focusVideoUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/franquicias/batman.mp4",
-        "focusVideoWebmUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/franquicias/batman.webm"
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "75e812e9-c41d-4234-819c-3f38a7eb55a3",
-        "title": "Die Hard",
+        "title": "Duro de Matar",
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/franquicias/die_hard.webp",
         "coverEmoji": null,
-        "focusGifUrl": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/die_hard.webp",
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/franquicias/die_hard.webp",
         "heroVideoUrl": null,
@@ -4147,7 +4159,9 @@
             "catalogId": "collection_die_hard",
             "genre": "None"
           }
-        ]
+        ],
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "d22404f0-5e53-4f22-9549-428dcf0ea73a",
@@ -4155,7 +4169,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/franquicias/dune.webp",
         "coverEmoji": null,
-        "focusGifUrl": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/dune.webp",
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/franquicias/dune.webp",
         "heroVideoUrl": null,
@@ -4190,15 +4204,17 @@
             "catalogId": "collection_universe_dune",
             "genre": "None"
           }
-        ]
+        ],
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "764279e8-b73e-42c6-ac4d-f015c17f119e",
-        "title": "Fast & Furious",
+        "title": "Rápidos y Furiosos",
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/franquicias/fast_furious.webp",
         "coverEmoji": null,
-        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/fast_furious.gif",
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/fast_furious.webp",
         "focusGifEnabled": true,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/franquicias/fast_furious.webp",
         "heroVideoUrl": null,
@@ -4221,8 +4237,8 @@
             "genre": "None"
           }
         ],
-        "focusVideoUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/franquicias/fast_furious.mp4",
-        "focusVideoWebmUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/franquicias/fast_furious.webm"
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "81a7ae95-ef76-4472-8a11-d94a8642ae84",
@@ -4230,7 +4246,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/franquicias/halloween.webp",
         "coverEmoji": null,
-        "focusGifUrl": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/halloween.webp",
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/franquicias/halloween.webp",
         "heroVideoUrl": null,
@@ -4252,15 +4268,17 @@
             "catalogId": "collection_halloween",
             "genre": "None"
           }
-        ]
+        ],
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "34fca261-b3cf-4888-95cd-58348483b793",
-        "title": "Hunger Games",
+        "title": "Los Juegos del Hambre",
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/franquicias/hunger_games.webp",
         "coverEmoji": null,
-        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/hunger_games.gif",
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/hunger_games.webp",
         "focusGifEnabled": true,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/franquicias/hunger_games.webp",
         "heroVideoUrl": null,
@@ -4283,8 +4301,8 @@
             "genre": "None"
           }
         ],
-        "focusVideoUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/franquicias/hunger_games.mp4",
-        "focusVideoWebmUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/franquicias/hunger_games.webm"
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "8b87c8c3-7d38-4835-9fde-7ec9daadfac7",
@@ -4292,7 +4310,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/franquicias/indiana_jones.webp",
         "coverEmoji": null,
-        "focusGifUrl": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/indiana_jones.webp",
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/franquicias/indiana_jones.webp",
         "heroVideoUrl": null,
@@ -4327,7 +4345,9 @@
             "catalogId": "collection_universe_indiana_jones",
             "genre": "None"
           }
-        ]
+        ],
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "9e53636d-336a-4523-820f-2268fd1d548a",
@@ -4335,7 +4355,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/franquicias/james_bond.webp",
         "coverEmoji": null,
-        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/james_bond.gif",
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/james_bond.webp",
         "focusGifEnabled": true,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/franquicias/james_bond.webp",
         "heroVideoUrl": null,
@@ -4358,8 +4378,8 @@
             "genre": "None"
           }
         ],
-        "focusVideoUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/franquicias/james_bond.mp4",
-        "focusVideoWebmUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/franquicias/james_bond.webm"
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "088bd73f-f128-4d90-b6f0-2d4943d3aec8",
@@ -4367,7 +4387,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/franquicias/john_wick.webp",
         "coverEmoji": null,
-        "focusGifUrl": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/john_wick.webp",
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/franquicias/john_wick.webp",
         "heroVideoUrl": null,
@@ -4389,7 +4409,9 @@
             "catalogId": "collection_john_wick",
             "genre": "None"
           }
-        ]
+        ],
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "cbaf1641-92a6-4626-996c-97d33be0d9dc",
@@ -4397,7 +4419,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/franquicias/jurassic_park.webp",
         "coverEmoji": null,
-        "focusGifUrl": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/jurassic_park.webp",
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/franquicias/jurassic_park.webp",
         "heroVideoUrl": null,
@@ -4432,15 +4454,17 @@
             "catalogId": "collection_universe_jurassic",
             "genre": "None"
           }
-        ]
+        ],
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "11bdd3ae-ccce-413f-a0a1-4e31994ded50",
-        "title": "Lord of the Rings",
+        "title": "El Señor de los Anillos",
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/franquicias/lord_of_the_rings.webp",
         "coverEmoji": null,
-        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/lord_of_the_rings.gif",
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/lord_of_the_rings.webp",
         "focusGifEnabled": true,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/franquicias/lord_of_the_rings.webp",
         "heroVideoUrl": null,
@@ -4476,8 +4500,8 @@
             "genre": "None"
           }
         ],
-        "focusVideoUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/franquicias/lord_of_the_rings.mp4",
-        "focusVideoWebmUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/franquicias/lord_of_the_rings.webm"
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "9025f118-8285-4919-883a-914dcdb70921",
@@ -4485,7 +4509,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/franquicias/mad_max.webp",
         "coverEmoji": null,
-        "focusGifUrl": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/mad_max.webp",
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/franquicias/mad_max.webp",
         "heroVideoUrl": null,
@@ -4507,15 +4531,17 @@
             "catalogId": "collection_mad_max",
             "genre": "None"
           }
-        ]
+        ],
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "3dd3bf25-9f9f-4972-9d3b-c774365a0bd5",
-        "title": "Mission Impossible",
+        "title": "Misión Imposible",
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/franquicias/mission_impossible.webp",
         "coverEmoji": null,
-        "focusGifUrl": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/mission_impossible.webp",
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/franquicias/mission_impossible.webp",
         "heroVideoUrl": null,
@@ -4537,15 +4563,17 @@
             "catalogId": "collection_mission_impossible",
             "genre": "None"
           }
-        ]
+        ],
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "7f07fa99-8792-44a7-a840-11eb088185d3",
-        "title": "Nightmare on Elm Street",
+        "title": "Pesadilla en la Calle Elm",
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/franquicias/nightmare_on_elm_street.webp",
         "coverEmoji": null,
-        "focusGifUrl": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/nightmare_on_elm_street.webp",
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/franquicias/nightmare_on_elm_street.webp",
         "heroVideoUrl": null,
@@ -4567,15 +4595,17 @@
             "catalogId": "collection_nightmare_elm_street",
             "genre": "None"
           }
-        ]
+        ],
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "f7497443-8156-4b1a-af9d-94f3e974e423",
-        "title": "Pirates of the Caribbean",
+        "title": "Piratas del Caribe",
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/franquicias/pirates_of_the_caribbean.webp",
         "coverEmoji": null,
-        "focusGifUrl": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/pirates_of_the_caribbean.webp",
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/franquicias/pirates_of_the_caribbean.webp",
         "heroVideoUrl": null,
@@ -4597,15 +4627,17 @@
             "catalogId": "collection_pirates",
             "genre": "None"
           }
-        ]
+        ],
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "e5faab14-e807-4e23-a0b0-b78d1c33558e",
-        "title": "Planet of the Apes",
+        "title": "El Planeta de los Simios",
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/franquicias/planet_of_the_apes.webp",
         "coverEmoji": null,
-        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/planet_of_the_apes.gif",
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/planet_of_the_apes.webp",
         "focusGifEnabled": true,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/franquicias/planet_of_the_apes.webp",
         "heroVideoUrl": null,
@@ -4628,8 +4660,8 @@
             "genre": "None"
           }
         ],
-        "focusVideoUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/franquicias/planet_of_the_apes.mp4",
-        "focusVideoWebmUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/franquicias/planet_of_the_apes.webm"
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "f8cf1e0c-7f5e-44d7-b590-980d5e23626b",
@@ -4637,7 +4669,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/franquicias/predator.webp",
         "coverEmoji": null,
-        "focusGifUrl": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/predator.webp",
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/franquicias/predator.webp",
         "heroVideoUrl": null,
@@ -4659,7 +4691,9 @@
             "catalogId": "collection_predator",
             "genre": "None"
           }
-        ]
+        ],
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "9f7cdf0a-00a8-4722-9124-6f7e8b1acbee",
@@ -4667,7 +4701,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/franquicias/rambo.webp",
         "coverEmoji": null,
-        "focusGifUrl": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/rambo.webp",
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/franquicias/rambo.webp",
         "heroVideoUrl": null,
@@ -4689,7 +4723,9 @@
             "catalogId": "collection_rambo",
             "genre": "None"
           }
-        ]
+        ],
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "d7114475-9b87-47cb-b08c-196a9ae99e95",
@@ -4697,7 +4733,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/franquicias/saw.webp",
         "coverEmoji": null,
-        "focusGifUrl": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/saw.webp",
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/franquicias/saw.webp",
         "heroVideoUrl": null,
@@ -4719,7 +4755,9 @@
             "catalogId": "collection_saw",
             "genre": "None"
           }
-        ]
+        ],
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "9dc60230-0ac8-44b3-9983-edb40bc307cb",
@@ -4727,7 +4765,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/franquicias/scary_movie.webp",
         "coverEmoji": null,
-        "focusGifUrl": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/scary_movie.webp",
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/franquicias/scary_movie.webp",
         "heroVideoUrl": null,
@@ -4749,7 +4787,9 @@
             "catalogId": "collection_scary_movie",
             "genre": "None"
           }
-        ]
+        ],
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "8d09b33e-96c9-4ac2-b1de-b418f3edf329",
@@ -4757,7 +4797,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/franquicias/scream.webp",
         "coverEmoji": null,
-        "focusGifUrl": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/scream.webp",
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/franquicias/scream.webp",
         "heroVideoUrl": null,
@@ -4779,7 +4819,9 @@
             "catalogId": "collection_scream",
             "genre": "None"
           }
-        ]
+        ],
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "16515a9c-9d59-402e-8c93-6ca3837cb7c1",
@@ -4787,7 +4829,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/franquicias/spider_man.webp",
         "coverEmoji": null,
-        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/spider_man.gif",
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/spider_man.webp",
         "focusGifEnabled": true,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/franquicias/spider_man.webp",
         "heroVideoUrl": null,
@@ -4810,8 +4852,8 @@
             "genre": "None"
           }
         ],
-        "focusVideoUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/franquicias/spider_man.mp4",
-        "focusVideoWebmUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/franquicias/spider_man.webm"
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "b2669d1c-df73-4c98-a50f-96c663575519",
@@ -4819,7 +4861,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/franquicias/star_trek.webp",
         "coverEmoji": null,
-        "focusGifUrl": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/star_trek.webp",
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/franquicias/star_trek.webp",
         "heroVideoUrl": null,
@@ -4841,7 +4883,9 @@
             "catalogId": "collection_star_trek",
             "genre": "None"
           }
-        ]
+        ],
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "eac38a1f-aee6-49e8-9b05-246d2ac30725",
@@ -4849,7 +4893,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/franquicias/star_wars.webp",
         "coverEmoji": null,
-        "focusGifUrl": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/star_wars.webp",
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/franquicias/star_wars.webp",
         "heroVideoUrl": null,
@@ -4884,7 +4928,9 @@
             "catalogId": "collection_universe_star_wars",
             "genre": "None"
           }
-        ]
+        ],
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "cb3f3e48-d4dd-4adf-843f-6fa70f25a8be",
@@ -4892,7 +4938,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/franquicias/superman.webp",
         "coverEmoji": null,
-        "focusGifUrl": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/superman.webp",
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/franquicias/superman.webp",
         "heroVideoUrl": null,
@@ -4914,7 +4960,9 @@
             "catalogId": "collection_superman",
             "genre": "None"
           }
-        ]
+        ],
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "05ac36a1-1cba-4d08-b1ad-1d3d378a1211",
@@ -4922,7 +4970,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/franquicias/terminator.webp",
         "coverEmoji": null,
-        "focusGifUrl": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/terminator.webp",
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/franquicias/terminator.webp",
         "heroVideoUrl": null,
@@ -4944,7 +4992,9 @@
             "catalogId": "collection_terminator",
             "genre": "None"
           }
-        ]
+        ],
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "d47d371f-13c2-41d6-b890-dbb8fd120683",
@@ -4952,7 +5002,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/franquicias/transformers.webp",
         "coverEmoji": null,
-        "focusGifUrl": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/transformers.webp",
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/franquicias/transformers.webp",
         "heroVideoUrl": null,
@@ -4974,7 +5024,9 @@
             "catalogId": "collection_transformers",
             "genre": "None"
           }
-        ]
+        ],
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "1dbf7418-268f-4ba2-98b7-ed33e05f9647",
@@ -4982,7 +5034,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/franquicias/x_men.webp",
         "coverEmoji": null,
-        "focusGifUrl": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/franquicias/x_men.webp",
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/franquicias/x_men.webp",
         "heroVideoUrl": null,
@@ -5017,7 +5069,9 @@
             "catalogId": "collection_universe_xmen",
             "genre": "None"
           }
-        ]
+        ],
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       }
     ]
   },
@@ -5036,7 +5090,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/estudios/20th_century.webp",
         "coverEmoji": null,
-        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/20th_century.gif",
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/20th_century.webp",
         "focusGifEnabled": true,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/estudios/20th_century.webp",
         "heroVideoUrl": null,
@@ -5098,8 +5152,8 @@
             "genre": "None"
           }
         ],
-        "focusVideoUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/20th_century.mp4",
-        "focusVideoWebmUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/20th_century.webm"
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "98b173fa-7f10-46dd-a1db-3878c11fc56d",
@@ -5107,7 +5161,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/estudios/a24.webp",
         "coverEmoji": null,
-        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/a24.gif",
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/a24.webp",
         "focusGifEnabled": true,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/estudios/a24.webp",
         "heroVideoUrl": null,
@@ -5143,8 +5197,8 @@
             "genre": "None"
           }
         ],
-        "focusVideoUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/a24.mp4",
-        "focusVideoWebmUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/a24.webm"
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "5262a9ad-9536-4723-bfc7-682643665709",
@@ -5152,7 +5206,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/estudios/amc.webp",
         "coverEmoji": null,
-        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/amc.gif",
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/amc.webp",
         "focusGifEnabled": true,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/estudios/amc.webp",
         "heroVideoUrl": null,
@@ -5201,8 +5255,8 @@
             "genre": "None"
           }
         ],
-        "focusVideoUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/amc.mp4",
-        "focusVideoWebmUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/amc.webm"
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "14d49864-826b-4614-ab66-248d2b70ac5c",
@@ -5210,7 +5264,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/estudios/blumhouse.webp",
         "coverEmoji": null,
-        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/blumhouse.gif",
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/blumhouse.webp",
         "focusGifEnabled": true,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/estudios/blumhouse.webp",
         "heroVideoUrl": null,
@@ -5246,8 +5300,8 @@
             "genre": "None"
           }
         ],
-        "focusVideoUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/blumhouse.mp4",
-        "focusVideoWebmUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/blumhouse.webm"
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "c936d78c-b4dd-4975-89c1-85fdaf28d72c",
@@ -5255,7 +5309,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/estudios/cartoon_network_studios.webp",
         "coverEmoji": null,
-        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/cartoon_network_studios.gif",
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/cartoon_network_studios.webp",
         "focusGifEnabled": true,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/estudios/cartoon_network_studios.webp",
         "heroVideoUrl": null,
@@ -5298,8 +5352,8 @@
             }
           }
         ],
-        "focusVideoUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/cartoon_network_studios.mp4",
-        "focusVideoWebmUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/cartoon_network_studios.webm"
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "910bba26-295a-4a02-bf60-2f9af862b536",
@@ -5307,7 +5361,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/estudios/dc.webp",
         "coverEmoji": null,
-        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/dc.gif",
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/dc.webp",
         "focusGifEnabled": true,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/estudios/dc.webp",
         "heroVideoUrl": null,
@@ -5447,8 +5501,8 @@
             "genre": "None"
           }
         ],
-        "focusVideoUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/dc.mp4",
-        "focusVideoWebmUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/dc.webm"
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "eb4eb462-d3f3-4060-ad1c-a483ccf325d9",
@@ -5456,7 +5510,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/estudios/disney_animated.webp",
         "coverEmoji": null,
-        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/disney_animated.gif",
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/disney_animated.webp",
         "focusGifEnabled": true,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/estudios/disney_animated.webp",
         "heroVideoUrl": null,
@@ -5518,8 +5572,8 @@
             "genre": "None"
           }
         ],
-        "focusVideoUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/disney_animated.mp4",
-        "focusVideoWebmUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/disney_animated.webm"
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "1d99df23-fe2a-4de0-9ed2-f76bf9e420d3",
@@ -5527,7 +5581,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/estudios/dreamworks.webp",
         "coverEmoji": null,
-        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/dreamworks.gif",
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/dreamworks.webp",
         "focusGifEnabled": true,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/estudios/dreamworks.webp",
         "heroVideoUrl": null,
@@ -5563,8 +5617,8 @@
             "genre": "None"
           }
         ],
-        "focusVideoUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/dreamworks.mp4",
-        "focusVideoWebmUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/dreamworks.webm"
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "9f5412a5-c92e-4cbe-ab5b-65ce30e76773",
@@ -5572,7 +5626,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/estudios/fx.webp",
         "coverEmoji": null,
-        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/fx.gif",
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/fx.webp",
         "focusGifEnabled": true,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/estudios/fx.webp",
         "heroVideoUrl": null,
@@ -5621,8 +5675,8 @@
             "genre": "None"
           }
         ],
-        "focusVideoUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/fx.mp4",
-        "focusVideoWebmUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/fx.webm"
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "ace9341f-ff45-4fb2-849f-5ede1d9f35f2",
@@ -5630,7 +5684,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/estudios/hbo.webp",
         "coverEmoji": null,
-        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/hbo.gif",
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/hbo.webp",
         "focusGifEnabled": true,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/estudios/hbo.webp",
         "heroVideoUrl": null,
@@ -5692,8 +5746,8 @@
             "genre": "None"
           }
         ],
-        "focusVideoUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/hbo.mp4",
-        "focusVideoWebmUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/hbo.webm"
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "a3b46132-b6cb-4341-b6f6-b79b71b5904f",
@@ -5701,7 +5755,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/estudios/illumination.webp",
         "coverEmoji": null,
-        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/illumination.gif",
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/illumination.webp",
         "focusGifEnabled": true,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/estudios/illumination.webp",
         "heroVideoUrl": null,
@@ -5750,8 +5804,8 @@
             "genre": "None"
           }
         ],
-        "focusVideoUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/illumination.mp4",
-        "focusVideoWebmUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/illumination.webm"
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "59e76172-d279-463a-845b-834c15206903",
@@ -5759,7 +5813,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/estudios/legendary.webp",
         "coverEmoji": null,
-        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/legendary.gif",
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/legendary.webp",
         "focusGifEnabled": true,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/estudios/legendary.webp",
         "heroVideoUrl": null,
@@ -5821,8 +5875,8 @@
             "genre": "None"
           }
         ],
-        "focusVideoUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/legendary.mp4",
-        "focusVideoWebmUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/legendary.webm"
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "6830e592-0131-40af-af95-b0d6a077b4b7",
@@ -5830,7 +5884,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/estudios/lionsgate.webp",
         "coverEmoji": null,
-        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/lionsgate.gif",
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/lionsgate.webp",
         "focusGifEnabled": true,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/estudios/lionsgate.webp",
         "heroVideoUrl": null,
@@ -5866,8 +5920,8 @@
             "genre": "None"
           }
         ],
-        "focusVideoUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/lionsgate.mp4",
-        "focusVideoWebmUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/lionsgate.webm"
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "c4ce4fae-856a-4d1d-98c0-c5e0f9c109ad",
@@ -5875,7 +5929,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/estudios/lucasfilm.webp",
         "coverEmoji": null,
-        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/lucasfilm.gif",
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/lucasfilm.webp",
         "focusGifEnabled": true,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/estudios/lucasfilm.webp",
         "heroVideoUrl": null,
@@ -5937,8 +5991,8 @@
             "genre": "None"
           }
         ],
-        "focusVideoUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/lucasfilm.mp4",
-        "focusVideoWebmUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/lucasfilm.webm"
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "cfffabd4-54ac-4ea7-a4d3-bb857c163793",
@@ -5946,7 +6000,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/estudios/marvel.webp",
         "coverEmoji": null,
-        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/marvel.gif",
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/marvel.webp",
         "focusGifEnabled": true,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/estudios/marvel.webp",
         "heroVideoUrl": null,
@@ -6086,8 +6140,8 @@
             "genre": "None"
           }
         ],
-        "focusVideoUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/marvel.mp4",
-        "focusVideoWebmUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/marvel.webm"
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "dd8b529a-5c93-4f49-9c66-1463da1abc11",
@@ -6095,7 +6149,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/estudios/new_line_cinema.webp",
         "coverEmoji": null,
-        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/new_line_cinema.gif",
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/new_line_cinema.webp",
         "focusGifEnabled": true,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/estudios/new_line_cinema.webp",
         "heroVideoUrl": null,
@@ -6118,8 +6172,8 @@
             "genre": "None"
           }
         ],
-        "focusVideoUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/new_line_cinema.mp4",
-        "focusVideoWebmUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/new_line_cinema.webm"
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "494831db-78a3-4121-b834-ee161478df77",
@@ -6127,7 +6181,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/estudios/nickelodeon_animation.webp",
         "coverEmoji": null,
-        "focusGifUrl": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/nickelodeon_animation.webp",
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/estudios/nickelodeon_animation.webp",
         "heroVideoUrl": null,
@@ -6149,7 +6203,9 @@
             "catalogId": "network_nickelodeon_series",
             "genre": "None"
           }
-        ]
+        ],
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "00834446-cd62-4b28-bfbf-18c26debfdef",
@@ -6157,7 +6213,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/estudios/paramount_pictures.webp",
         "coverEmoji": null,
-        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/paramount_pictures.gif",
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/paramount_pictures.webp",
         "focusGifEnabled": true,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/estudios/paramount_pictures.webp",
         "heroVideoUrl": null,
@@ -6219,8 +6275,8 @@
             "genre": "None"
           }
         ],
-        "focusVideoUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/paramount_pictures.mp4",
-        "focusVideoWebmUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/paramount_pictures.webm"
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "30ed6b9c-1244-4279-9869-59370489ca28",
@@ -6228,7 +6284,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/estudios/pixar.webp",
         "coverEmoji": null,
-        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/pixar.gif",
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/pixar.webp",
         "focusGifEnabled": true,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/estudios/pixar.webp",
         "heroVideoUrl": null,
@@ -6264,8 +6320,8 @@
             "genre": "None"
           }
         ],
-        "focusVideoUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/pixar.mp4",
-        "focusVideoWebmUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/pixar.webm"
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "355aa677-d075-4494-b840-00a91d17201e",
@@ -6273,7 +6329,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/estudios/sony_pictures.webp",
         "coverEmoji": null,
-        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/sony_pictures.gif",
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/sony_pictures.webp",
         "focusGifEnabled": true,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/estudios/sony_pictures.webp",
         "heroVideoUrl": null,
@@ -6335,8 +6391,8 @@
             "genre": "None"
           }
         ],
-        "focusVideoUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/sony_pictures.mp4",
-        "focusVideoWebmUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/sony_pictures.webm"
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "043a1ce6-1c59-4b05-906e-50221002033a",
@@ -6344,7 +6400,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/estudios/studio_ghibli.webp",
         "coverEmoji": null,
-        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/studio_ghibli.gif",
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/studio_ghibli.webp",
         "focusGifEnabled": true,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/estudios/studio_ghibli.webp",
         "heroVideoUrl": null,
@@ -6367,8 +6423,8 @@
             "genre": "None"
           }
         ],
-        "focusVideoUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/studio_ghibli.mp4",
-        "focusVideoWebmUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/studio_ghibli.webm"
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "712ad850-d25d-4409-a12b-2014fc91e74c",
@@ -6376,7 +6432,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/estudios/universal_pictures.webp",
         "coverEmoji": null,
-        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/universal_pictures.gif",
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/universal_pictures.webp",
         "focusGifEnabled": true,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/estudios/universal_pictures.webp",
         "heroVideoUrl": null,
@@ -6438,8 +6494,8 @@
             "genre": "None"
           }
         ],
-        "focusVideoUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/universal_pictures.mp4",
-        "focusVideoWebmUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/universal_pictures.webm"
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       },
       {
         "id": "4820ffad-fbce-4b7f-a9fd-0222b2875b0f",
@@ -6447,7 +6503,7 @@
         "hideTitle": true,
         "coverImageUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/covers/estudios/warner_bros.webp",
         "coverEmoji": null,
-        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/warner_bros.gif",
+        "focusGifUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/gifs/estudios/warner_bros.webp",
         "focusGifEnabled": true,
         "heroBackdropUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/heroes/estudios/warner_bros.webp",
         "heroVideoUrl": null,
@@ -6509,8 +6565,8 @@
             "genre": "None"
           }
         ],
-        "focusVideoUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/warner_bros.mp4",
-        "focusVideoWebmUrl": "https://raw.githubusercontent.com/Cuuno/tv-hub/main/collections/assets/videos/estudios/warner_bros.webm"
+        "focusVideoUrl": null,
+        "focusVideoWebmUrl": null
       }
     ]
   },
