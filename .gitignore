@@ -3,3 +3,5 @@ __pycache__/
 *.pyc
 .DS_Store
 collections/nuvio-collections.template.json
+iptv/*.estado.json
+iptv/*.descartados_xxx.txt
