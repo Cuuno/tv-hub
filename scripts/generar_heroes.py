@@ -30,6 +30,11 @@ if not TMDB_KEY:
                 TMDB_KEY = line.strip().split("=", 1)[1].strip().strip('"').strip("'")
                 break
 
+if TMDB_KEY.startswith("TMDB_API_KEY="):
+    TMDB_KEY = TMDB_KEY.split("=", 1)[1].strip().strip('"').strip("'")
+if TMDB_KEY.lower().startswith("bearer "):
+    TMDB_KEY = TMDB_KEY[7:].strip()
+
 HEADERS = {"User-Agent": "Mozilla/5.0"}
 
 # Mapping of (collection_slug, folder_slug) -> TMDB query spec
@@ -202,11 +207,17 @@ SPECS = {
 
 
 def tmdb_get(endpoint, params=None):
-    q = {"api_key": TMDB_KEY, "include_adult": "false", "language": "es-MX"}
+    q = {"include_adult": "false", "language": "es-MX"}
+    headers = dict(HEADERS)
+    # Soporta tanto API Read Access Token (JWT v4 con puntos) como API Key v3 (hex corto)
+    if "." in TMDB_KEY or len(TMDB_KEY) > 40:
+        headers["Authorization"] = f"Bearer {TMDB_KEY}"
+    else:
+        q["api_key"] = TMDB_KEY
     if params:
         q.update(params)
     url = f"https://api.themoviedb.org/3/{endpoint}?{urllib.parse.urlencode(q)}"
-    req = urllib.request.Request(url, headers=HEADERS)
+    req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req, timeout=12) as r:
         return json.loads(r.read())
 
